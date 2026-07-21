@@ -1,0 +1,505 @@
+/* ============================================================
+   GERAL
+   ============================================================ */
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    text-align: center;
+}
+
+.pattern_background {
+    background: linear-gradient(rgba(255, 255, 255, 0.96), rgba(255, 255, 255, 0.96)), url("imagens/vegetables_pattern.jpg");
+    background-size: cover;
+
+}
+
+footer {
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 30px;
+    background-color: #F0F0F0;
+}
+
+/* ============================================================
+   NAVBAR
+   ============================================================ */
+
+.navbar {
+    background-color: #F0F0F0;
+    padding: 10px 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.navbar-brand {
+    font-family: 'Share Tech', sans-serif;
+    font-size: 2.5rem;
+    color: #26272B !important;
+}
+
+.navbar-nav {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.menu-item {
+    color: #5F6B7A !important;
+    transition: color 0.2s ease;
+    padding: 0 15px;
+}
+
+.navbar-light .navbar-nav .nav-link.active,
+.menu-item:hover,
+.menu-item.active {
+    color: #26272B !important;
+}
+
+.vr {
+    opacity: 0.3;
+    height: 1.2em;
+    margin: 0 10px;
+}
+
+/* ============================================================
+   LOGIN
+   ============================================================ */
+
+.bg-light {
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url("imagens/entradaEstufa.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.login-container {
+    max-width: 450px;
+    margin: 0 auto;
+}
+
+.login-card {
+    padding: 2.5rem;
+    background-color: rgba(255, 255, 255, 0.75) !important;
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 16px !important;
+}
+
+.form-label {
+    color: #1c2e1a;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.form-input {
+    height: 48px;
+    font-size: 1rem;
+    background-color: #ffffff !important;
+    color: #2b2b2b !important;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    padding-left: 12px;
+    transition: all 0.2s ease-in-out;
+}
+
+.form-input:focus {
+    border-color: #26272B;
+    box-shadow: 0 0 0 0.25rem rgba(59, 83, 54, 0.25);
+    outline: 0;
+}
+
+.btn-greenhouse {
+    background-color: #26272B !important;
+    border-color: #26272B !important;
+    color: #ffffff !important;
+    height: 48px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border-radius: 8px;
+    transition: all 0.2s ease-in-out;
+}
+
+.btn-greenhouse:hover {
+    background-color: #26272B !important;
+    border-color: #26272B !important;
+    transform: translateY(-1px);
+}
+
+.btn-greenhouse:active {
+    transform: translateY(1px);
+}
+
+/* ============================================================
+   IMAGENS
+   ============================================================ */
+
+.center {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+    padding-top: 20px;
+}
+
+.center-img {
+    display: block;
+    margin: 0 auto;
+    width: 80%;
+    height: auto;
+}
+
+/* ============================================================
+   TABELAS E CARDS
+   ============================================================ */
+
+.table {
+    text-align: center;
+    background-color: #26272B;
+    color: #5F6B7A;
+    text-align: center;
+}
+
+.table_black {
+    background-color: #26272B;
+    color: gray;
+    border-collapse: collapse;
+    text-align: center;
+    border: none;
+    width: 100%;
+    table-layout: fixed;
+    /* Força as colunas a terem tamanhos idênticos e fixos */
+}
+
+.table_black th,
+.table_black td {
+    width: 33.333% !important;
+    /* Tranca cada coluna em exatamente um terço do card */
+    border-bottom: 1px solid grey;
+    color: white;
+    padding: 12px 8px;
+    /* Ajustado para dar folga nas laterais */
+    font-size: 16px;
+    word-wrap: break-word;
+    /* Força a quebra de texto longa (como as datas) para não alargar a coluna */
+    overflow-wrap: break-word;
+    white-space: normal;
+    /* PERMITE que o texto quebre linha se não couber na coluna */
+    vertical-align: middle;
+}
+
+.table_black tr.icon th {
+    white-space: nowrap;
+    /* Impede o texto de quebrar linha sozinho */
+}
+
+.card {
+    background-color: #26272B;
+    padding: 20px;
+    margin: 20px auto;
+    border-radius: 20px;
+    width: 85%;
+    /* Ajustado para dar um pouco mais de espaço lateral */
+    max-width: 1200px;
+    /* Impede que em ecrãs gigantes o card fique demasiado esticado */
+    transition: transform 0.3s ease, box-shadow 0.3s ease, opacity 0.3s ease;
+    /* Suavizar a animação ao passar o rato */
+}
+
+.list-group {
+    border-radius: 12px !important;
+    /* Arredonda os cantos da caixa branca global */
+    overflow: hidden;
+    /* OBRIGA os itens de dentro a respeitarem o arredondamento */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+    /* Dá uma ligeira profundidade à caixa branca */
+    margin: 5px 0;
+}
+
+.card:hover {
+    opacity: 0.97;
+    transform: scale(1.03);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+}
+
+.card-header {
+    color: white;
+    font-size: 20px;
+    text-align: center;
+}
+
+/* ============================================================
+   ÍCONES (sensores e atuadores)
+   ============================================================ */
+
+.icon {
+    font-size: 32px;
+}
+
+.icon-sensor {
+    font-size: 50px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+/* Garante que o texto descritivo dos cabeçalhos (ex: "Sensor de Temperatura") 
+   não quebre o layout e reduza de forma elegante se o ecrã for pequeno */
+.table_black tr.icon div {
+    font-size: 15px !important;
+    font-weight: 600;
+    line-height: 1.3;
+    margin-top: 5px;
+    white-space: normal;
+    /* Alinha o texto em múltiplas linhas perfeitamente centralizadas */
+}
+
+/* ============================================================
+   SWITCHES (atuadores)
+   ============================================================ */
+
+.center-switch {
+    text-align: center;
+    vertical-align: middle;
+}
+
+.form-switch {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin: 10px 0;
+    padding: 0;
+}
+
+/* Formata os textos OFF e ON de maneira idêntica */
+.form-switch strong {
+    font-size: 14px;
+    color: white;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.form-switch input[type="checkbox"] {
+    width: 50px;
+    height: 25px;
+    appearance: none;
+    background: #ccc;
+    outline: none;
+    border-radius: 25px;
+    position: relative;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    margin: 0;
+    /* Remove margens do Bootstrap que entortam o alinhamento */
+}
+
+.form-switch input[type="checkbox"]::before {
+    content: '';
+    position: absolute;
+    width: 21px;
+    height: 21px;
+    background: white;
+    border-radius: 50%;
+    top: 2px;
+    left: 2px;
+    transition: transform 0.3s ease;
+}
+
+.form-switch input[type="checkbox"]:checked {
+    background: #4CAF50;
+}
+
+.form-switch input[type="checkbox"]:checked::before {
+    transform: translateX(25px);
+}
+
+/* ============================================================
+   BOTÃO DE EMERGÊNCIA
+   ============================================================ */
+
+#botao-emergencia {
+    padding: 10px 150px;
+    font-size: 20px;
+    border: none;
+    background-color: #26272B;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+#botao-emergencia:hover:not(:disabled) {
+    background-color: #26272B;
+}
+
+#botao-emergencia:disabled {
+    cursor: not-allowed;
+    opacity: 0.85;
+}
+
+/* ============================================================
+   BADGES DE STATUS
+   ============================================================ */
+
+.badge {
+    font-size: 0.85rem;
+    padding: 6px 12px;
+}
+
+/* ============================================================
+   HISTÓRICO
+   ============================================================ */
+
+.btn-apagar {
+    font-size: 0.8rem;
+    padding: 0.25rem 0.5rem;
+}
+
+.list-group-item {
+    font-size: 0.9rem;
+}
+
+/* ============================================================
+   ALERTAS FLUTUANTES (automáticos)
+   ============================================================ */
+
+.alerta-automatico {
+    position: fixed;
+    top: 80px;
+    right: 20px;
+    z-index: 1050;
+    max-width: 400px;
+}
+
+/* ============================================================
+   ESTATISTICAS
+   ============================================================ */
+
+.chart-box {
+    padding: 20px;
+    margin-bottom: 25px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.chart-box:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.chart-container {
+    position: relative;
+    height: 280px;
+}
+
+/* ============================================================
+   IMAGEM
+   ============================================================ */
+
+.webcam-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+#videoElement {
+    width: 100%;
+    background: #ddd;
+    border-radius: 8px;
+}
+
+#canvas {
+    display: none;
+}
+
+.btn-capture {
+    font-size: 1.1rem;
+    padding: 10px 20px;
+    margin: 10px 5px;
+}
+
+.thumbnail {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.thumbnail:hover {
+    transform: scale(1.05);
+}
+
+.progress-container {
+    margin: 20px 0;
+    display: none;
+}
+
+.progress-text {
+    text-align: center;
+    margin-top: 5px;
+    font-weight: bold;
+}
+
+#imageGallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+
+/* ============================================================
+   RESPONSIVO (telemóvel)
+   ============================================================ */
+
+@media (max-width: 768px) {
+    .navbar-brand {
+        font-size: 1.8rem;
+    }
+
+    .menu-item {
+        font-size: 18px;
+    }
+
+    .center {
+        width: 80%;
+    }
+
+    #botao-emergencia {
+        padding: 10px 40px;
+        font-size: 16px;
+    }
+
+    .icon {
+        font-size: 28px;
+    }
+
+    .table th,
+    .table td {
+        font-size: 0.85rem;
+        padding: 8px 4px;
+    }
+}
+
+
+.weather-card {
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 10px;
+    background: #f8f9fa;
+    margin-bottom: 10px;
+    /* Garante que os cartões dividem o espaço uniformemente se sobrarem margens */
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.weather-icon {
+    font-size: 28px;
+}
